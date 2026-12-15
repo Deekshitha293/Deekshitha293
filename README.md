@@ -1,4 +1,4 @@
-<img src="./walking-header.gif" width="100%" alt="Pixel character walking across a pale yellow background">
+<img src="./walking-header.gif" width="100%" alt="Pixel character with wavy hair and an olive jacket walking across the header">
 
 # 💫 hey there:
 I’m Deekshitha Bhairav, an AI & ML student at BNMIT in Bengaluru. I build AI agents, backend APIs and computer vision tools.
