@@ -1,4 +1,4 @@
-<img src="./profile-wave.svg" width="100%" alt="">
+<img src="./walking-header.gif" width="100%" alt="Pixel character walking across a pale yellow background">
 
 # 💫 hey there:
 I’m Deekshitha Bhairav, an AI & ML student at BNMIT in Bengaluru. I build AI agents, backend APIs and computer vision tools.
@@ -24,5 +24,3 @@ Away from the keyboard, I sketch and co-run KD Decors.
 [![](https://visitcount.itsvg.in/api?id=Deekshitha293&icon=0&color=6)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<img src="./profile-wave.svg" width="100%" alt="">
