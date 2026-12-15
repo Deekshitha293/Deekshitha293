@@ -1,4 +1,4 @@
-<img src="./walking-header.gif" width="100%" alt="Pixel character with wavy hair and an olive jacket walking across the header">
+<img src="./walking-header.gif" width="100%" alt="Pixel character in an olive jacket walks, waves and says hiii with a heart">
 
 # 💫 hey there:
 I’m Deekshitha Bhairav, an AI & ML student at BNMIT in Bengaluru. I build AI agents, backend APIs and computer vision tools.
