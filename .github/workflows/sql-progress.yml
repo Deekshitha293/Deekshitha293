@@ -1,0 +1,36 @@
+name: SQL progress
+on:
+  push:
+    branches: [main]
+    paths: ['SQL.md', '.github/workflows/sql-progress.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sql-progress
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Count completed days
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          days = re.findall(r'^- \[([ xX])\] Day ([1-7]) ', Path('SQL.md').read_text(), re.M)
+          assert [d for _, d in days] == list('1234567')
+          count = sum(x != ' ' for x,d in days)
+          bar = ''.join('🟩' if x != ' ' else '⬜' for x,d in days)
+          p = Path('README.md')
+          text, n = re.subn(r'<!-- sql-start -->.*?<!-- sql-end -->', f'<!-- sql-start -->{bar} **{count}/7 days** · {round(100*count/7)}%<!-- sql-end -->', p.read_text())
+          assert n == 1
+          p.write_text(text)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh SQL progress"
+          git push
